@@ -1,7 +1,11 @@
 # Usage between computer
 ## New PC usage
-    cd ~
-    git clone .vim
+    1. cd ~
+    2. git clone git@github.com:FromPointer/git-tutor.git .vim
 
 ## Update between PC
-    git pull
+    git pull origin remote-branch-name:local-branch-name
+
+    or
+
+    git fetch and git merge
