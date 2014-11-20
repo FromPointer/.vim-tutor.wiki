@@ -19,3 +19,5 @@
     git rm -r bundle/插件名
 
     
+
+From: [pathogen+git install plugin](http://lostjs.com/2012/02/04/use-pathogen-and-git-to-manage-vimfiles/)
