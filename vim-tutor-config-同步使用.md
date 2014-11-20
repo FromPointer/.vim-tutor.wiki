@@ -1,4 +1,4 @@
-# Usage between computer
+# Usage between Diff PC
 ## New PC usage
     1. cd ~
     2. git clone git@github.com:FromPointer/git-tutor.git .vim
