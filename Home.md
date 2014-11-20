@@ -1,13 +1,13 @@
 #Welcome to the git-tutor wiki!
 
-##The tutorial about vim usage
+##The tutorial is about vim's usage
 
-1. 将pathogen.vim安装在~/.vim/autoload里
+    1. 将pathogen.vim安装在~/.vim/autoload里
  
-2. 在vimrc里加一句call pathogen#runtime_append_all_bundles() 
+    2. 在vimrc里加一句call pathogen#runtime_append_all_bundles() 
 
-3. 以后可以用各种方法（unzip/untar/svn-checkout/git-clone）将插件解压到~/.vim/bundle里，因为有2）那句，这些插件会自动被载入。 
+    3. 以后可以用各种方法（unzip/untar/svn-checkout/git-clone）将插件解压到~/.vim/bundle里，因为有2）那句，这些插件会自动被载入。 
 
-4. 这样可以免去插件安装过程，而且维护起来也更方便，要单个更新插件的话就更新bundle里的那个以插件名为名的目录就好。 
+    4. 这样可以免去插件安装过程，而且维护起来也更方便，要单个更新插件的话就更新bundle里的那个以插件名为名的目录就好。 
 
-5. 要生成帮助文档的话，就在vim下输入:call pathogen#helptags()
+    5. 要生成帮助文档的话，就在vim下输入:call pathogen#helptags()
