@@ -1,6 +1,6 @@
-Welcome to the git-tutor wiki!
+#Welcome to the git-tutor wiki!
 
-The tutorial about vim usage
+##The tutorial about vim usage
 
 1. 将pathogen.vim安装在~/.vim/autoload里
  
