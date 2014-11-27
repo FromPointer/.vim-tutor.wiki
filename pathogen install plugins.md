@@ -1,3 +1,6 @@
+###Prerequisites
+Installing Pathogen, if didn't install, please refer to [Pathogen Installing](https://github.com/tpope/vim-pathogen)
+
 ##1.安装插件
 ###安装插件的命令   
     git submodule add 插件的Git仓库地址 bundle/插件名字  
