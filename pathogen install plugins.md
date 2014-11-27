@@ -1,12 +1,12 @@
 ###Prerequisites
-Installing Pathogen, if didn't install, please refer to [Pathogen Installing](https://github.com/tpope/vim-pathogen)
+Installing Pathogen, if didn't install, please refer to [Pathogen's Installing](https://github.com/tpope/vim-pathogen)
 
 ##1.安装插件
 ###安装插件的命令   
     git submodule add 插件的Git仓库地址 bundle/插件名字  
   
-###Eg: install cocoa.vim    
-      git submodule add https://github.com/vim-scripts/cocoa.vim.git bundle/cocoa
+###Eg: Installing cocoa.vim    
+    git submodule add https://github.com/vim-scripts/cocoa.vim.git bundle/cocoa
 
 ##2.升级插件
 
